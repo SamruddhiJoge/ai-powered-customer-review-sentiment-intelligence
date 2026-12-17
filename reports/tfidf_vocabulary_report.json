@@ -1,0 +1,136 @@
+{
+    "training_samples": 39991,
+    "testing_samples": 9998,
+    "vocabulary_size": 15000,
+    "training_matrix_shape": [
+        39991,
+        15000
+    ],
+    "testing_matrix_shape": [
+        9998,
+        15000
+    ],
+    "training_matrix_density": 0.0020950230468522084,
+    "top_chi_square_features": [
+        {
+            "feature": "waste",
+            "chi_square_score": 420.215080809034
+        },
+        {
+            "feature": "waste money",
+            "chi_square_score": 338.83036219845553
+        },
+        {
+            "feature": "return",
+            "chi_square_score": 301.39133558397634
+        },
+        {
+            "feature": "junk",
+            "chi_square_score": 291.8481267060075
+        },
+        {
+            "feature": "returned",
+            "chi_square_score": 279.89378041239434
+        },
+        {
+            "feature": "star",
+            "chi_square_score": 235.8682988811859
+        },
+        {
+            "feature": "doesn work",
+            "chi_square_score": 221.8915514547429
+        },
+        {
+            "feature": "ok",
+            "chi_square_score": 215.31428330003595
+        },
+        {
+            "feature": "poor",
+            "chi_square_score": 210.81239271062663
+        },
+        {
+            "feature": "stopped",
+            "chi_square_score": 207.17418642327164
+        },
+        {
+            "feature": "did work",
+            "chi_square_score": 206.64039172486704
+        },
+        {
+            "feature": "didn work",
+            "chi_square_score": 195.74420488481715
+        },
+        {
+            "feature": "stopped working",
+            "chi_square_score": 193.16790113258912
+        },
+        {
+            "feature": "disappointed",
+            "chi_square_score": 187.9322721361455
+        },
+        {
+            "feature": "broke",
+            "chi_square_score": 173.8949629751233
+        },
+        {
+            "feature": "great",
+            "chi_square_score": 173.1070795489298
+        },
+        {
+            "feature": "useless",
+            "chi_square_score": 169.10824470189579
+        },
+        {
+            "feature": "returning",
+            "chi_square_score": 153.0136666946722
+        },
+        {
+            "feature": "don waste",
+            "chi_square_score": 147.1853925107393
+        },
+        {
+            "feature": "garbage",
+            "chi_square_score": 140.64801887785535
+        },
+        {
+            "feature": "refund",
+            "chi_square_score": 137.90006335226855
+        },
+        {
+            "feature": "months",
+            "chi_square_score": 133.91961682300956
+        },
+        {
+            "feature": "work",
+            "chi_square_score": 124.88975202164767
+        },
+        {
+            "feature": "defective",
+            "chi_square_score": 124.63248058593548
+        },
+        {
+            "feature": "poor quality",
+            "chi_square_score": 123.04824931210935
+        },
+        {
+            "feature": "doesn",
+            "chi_square_score": 121.96487220732476
+        },
+        {
+            "feature": "horrible",
+            "chi_square_score": 121.88349116629179
+        },
+        {
+            "feature": "okay",
+            "chi_square_score": 120.959208343576
+        },
+        {
+            "feature": "don buy",
+            "chi_square_score": 120.71543598280437
+        },
+        {
+            "feature": "love",
+            "chi_square_score": 111.67250237145687
+        }
+    ]
+}
