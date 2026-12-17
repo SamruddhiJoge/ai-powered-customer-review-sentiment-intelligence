@@ -11,6 +11,7 @@
 1. [Key Features](#key-features)
 1. [Technology Stack](#technology-stack)
 1. [Dataset](#dataset)
+1. [AUTHOR](#author)
 
 </details>
 
@@ -57,4 +58,5 @@ Amazon Reviews 2023 - Electronics.
 Dataset source:
 https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023
 
-
+## AUTHOR
+Samruddhi Joge
