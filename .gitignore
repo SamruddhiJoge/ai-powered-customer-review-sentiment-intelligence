@@ -1,0 +1,29 @@
+
+# Virtual environment
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# Data files
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Trained model artifacts
+models/**/*.pkl
+models/**/*.joblib
+models/**/*.pt
+models/**/*.pth
+models/**/*.safetensors
+
+# Logs and temporary files
+*.log
+.streamlit/secrets.toml

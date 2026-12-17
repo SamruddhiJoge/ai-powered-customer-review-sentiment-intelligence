@@ -1,0 +1,30 @@
+
+# Data handling
+pandas
+numpy
+pyarrow
+
+# Machine learning
+scikit-learn
+joblib
+
+# NLP
+nltk
+spacy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Application
+streamlit
+
+# Database
+sqlalchemy
+psycopg[binary]
+
+# Utilities
+python-dotenv
+requests
+tqdm
