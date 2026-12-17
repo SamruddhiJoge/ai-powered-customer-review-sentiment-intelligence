@@ -1,0 +1,56 @@
+{
+    "input_file": "data/raw/electronics_reviews_sample.csv",
+    "output_file": "data/processed/electronics_reviews_cleaned.csv",
+    "initial_rows": 50000,
+    "final_rows": 49989,
+    "rows_removed": 11,
+    "duplicate_reviews_removed": 0,
+    "columns_in_output": [
+        "rating",
+        "title",
+        "text",
+        "asin",
+        "parent_asin",
+        "timestamp",
+        "helpful_vote",
+        "verified_purchase",
+        "review_date",
+        "review_year",
+        "review_month",
+        "review_year_month",
+        "sentiment",
+        "cleaned_text",
+        "review_char_count",
+        "review_word_count"
+    ],
+    "missing_values": {
+        "rating": 0,
+        "title": 0,
+        "text": 0,
+        "asin": 0,
+        "parent_asin": 0,
+        "timestamp": 0,
+        "helpful_vote": 0,
+        "verified_purchase": 0,
+        "review_date": 0,
+        "review_year": 0,
+        "review_month": 0,
+        "review_year_month": 0,
+        "sentiment": 0,
+        "cleaned_text": 0,
+        "review_char_count": 0,
+        "review_word_count": 0
+    },
+    "rating_distribution": {
+        "1.0": 4143,
+        "2.0": 2116,
+        "3.0": 3412,
+        "4.0": 7381,
+        "5.0": 32937
+    },
+    "sentiment_distribution": {
+        "positive": 40318,
+        "negative": 6259,
+        "neutral": 3412
+    }
+}

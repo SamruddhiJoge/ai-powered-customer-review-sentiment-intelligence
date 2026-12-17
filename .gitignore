@@ -27,3 +27,18 @@ models/**/*.safetensors
 # Logs and temporary files
 *.log
 .streamlit/secrets.toml
+
+
+
+# Datasets
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# System
+.DS_Store
