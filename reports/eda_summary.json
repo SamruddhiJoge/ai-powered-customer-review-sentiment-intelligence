@@ -1,0 +1,20 @@
+{
+    "total_reviews": 49989,
+    "unique_products": 37504,
+    "average_rating": 4.26,
+    "average_review_words": 72.39,
+    "verified_purchase_percentage": 78.23,
+    "sentiment_distribution": {
+        "positive": 40318,
+        "negative": 6259,
+        "neutral": 3412
+    },
+    "rating_distribution": {
+        "1.0": 4143,
+        "2.0": 2116,
+        "3.0": 3412,
+        "4.0": 7381,
+        "5.0": 32937
+    },
+    "average_helpful_votes": 1.38
+}
