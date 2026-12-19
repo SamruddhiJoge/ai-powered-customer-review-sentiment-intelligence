@@ -44,3 +44,9 @@ venv/
 .DS_Store
 # Generated TF-IDF artifacts
 models/tfidf/
+
+
+# Generated ML model artifacts
+models/ml_models/*.joblib
+models/tfidf/*.pkl
+models/tfidf/*.npz
