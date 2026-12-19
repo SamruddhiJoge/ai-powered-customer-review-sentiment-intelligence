@@ -50,3 +50,6 @@ models/tfidf/
 models/ml_models/*.joblib
 models/tfidf/*.pkl
 models/tfidf/*.npz
+
+# DistilBERT model checkpoints
+models/bert/
